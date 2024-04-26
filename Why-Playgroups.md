@@ -2,6 +2,8 @@
 
 In today's fast-paced world, it's easy to underestimate the importance of play. But for young children, play is not just fun - it's essential for their development. Playgroups, where children gather to play and socialize with their peers, offer a unique environment that fosters a multitude of skills.
 
+![4](https://github.com/mulberryhkg/playgroup/assets/167988414/e4a133a1-7f0e-48d1-8c0a-21d2bb7e0d8b)
+
 ## Benefits of Playgroups
 
 Social Development: Playgroups provide a safe space for children to interact with others their age. This helps them develop important social skills like sharing, taking turns, communication, and cooperation.
